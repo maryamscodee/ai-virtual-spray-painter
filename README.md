@@ -1,10 +1,6 @@
 # AI Virtual Spray Painter
 
-**An AI-powered virtual painting application that allows users to draw on a digital canvas using hand gestures detected through a webcam.**
-
-<!-- Add demo links when available -->
-**Live Demo:** Coming soon  
-**Demo Video:** Coming soon
+An AI-powered virtual painting application that allows users to draw on a digital canvas using hand gestures detected through a webcam.
 
 ## Project Overview
 
@@ -14,18 +10,19 @@ The application supports multiple brush styles, different colours, gesture-based
 
 ## Team Members
 
-| Name | Role |
+| Name | Responsibilities |
 |---|---|
-| [Member 1] | [Role / Responsibilities] |
-| [Member 2] | [Role / Responsibilities] |
-| [Member 3] | [Role / Responsibilities] |
-| [Member 4] | [Role / Responsibilities] |
+| Munira Qutubuddin | Hand detection, MediaPipe integration and gesture recognition |
+| Maryam Saeed | Drawing engine, brush algorithms, cursor smoothing and painting logic |
+| Anoosha Zubair | Canvas interaction, colour controls, keyboard shortcuts, testing and evaluation |
+
+All team members contribute to integration, debugging and final project testing.
 
 ## Features
 
 - Real-time hand tracking using MediaPipe.
 - Gesture-based painting using pinch detection.
-- Three brush styles: Spray, Ink, and Diffuse.
+- Three brush styles: Spray, Ink and Diffuse.
 - Multiple selectable colours.
 - Fist gesture for erasing.
 - Open-palm gesture for switching brushes.
@@ -52,7 +49,7 @@ The model file is included in this repository and is required to run the applica
 
 - Python 3.12
 - A working webcam
-- Windows, macOS, or Linux
+- Windows, macOS or Linux
 
 ### 1. Clone the repository
 
@@ -116,20 +113,25 @@ This project uses live webcam input rather than a separately collected image dat
 
 Hand landmark detection is performed using the pretrained MediaPipe Hand Landmarker model. The application processes webcam frames and uses detected hand landmarks to recognize gestures and control drawing.
 
-**Model:** `hand_landmarker.task`  
+**Model:** `hand_landmarker.task`
+
 **Model source:** [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)
 
-## Results
+## Results and Testing
 
-| Evaluation | Result |
+The application has been tested for its core interactive features.
+
+| Test | Observed Result |
 |---|---|
-| Hand landmark detection | [Add measured result] |
-| Gesture recognition | [Add measured result] |
-| Brush functionality | [Add tested result] |
-| Eraser functionality | [Add tested result] |
-| Drawing performance | [Add measured result] |
+| Hand detection | Hand landmarks detected through webcam input |
+| Pinch-to-paint | Painting starts when pinch gesture is detected |
+| Pinch release | Painting stops when the pinch is released |
+| Brush switching | Open-palm gesture switches between brushes |
+| Erasing | Fist gesture activates erasing |
+| Brush selection | Three brush styles are available |
+| Canvas controls | Keyboard controls support colour selection, clearing and saving |
 
-*Results will be updated with observations and measurements from project testing.*
+Further testing will evaluate drawing accuracy, gesture recognition consistency and cursor stability.
 
 ## Project Structure
 
