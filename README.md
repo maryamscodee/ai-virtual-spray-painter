@@ -144,6 +144,9 @@ ai-virtual-spray-painter/
 ├── README.md
 └── .gitignore
 ```
+## Application Screenshot
+
+![AI Virtual Spray Painter](Screenshot.png)
 
 ## References
 
