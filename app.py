@@ -1017,6 +1017,7 @@ with st.sidebar:
 
 st.subheader("Live Webcam and Painting Canvas")
 
+
 ctx = webrtc_streamer(
     key="virtual-spray-painter",
     video_processor_factory=PainterProcessor,
@@ -1029,12 +1030,23 @@ ctx = webrtc_streamer(
         "iceServers": [
             {
                 "urls": [
-                    "stun:stun.l.google.com:19302"
+                    "stun:stun.relay.metered.ca:80"
                 ]
+            },
+            {
+                "urls": [
+                    "turn:global.relay.metered.ca:80",
+                    "turn:global.relay.metered.ca:80?transport=tcp",
+                    "turn:global.relay.metered.ca:443",
+                    "turns:global.relay.metered.ca:443?transport=tcp"
+                ],
+                "username": st.secrets["TURN_USERNAME"],
+                "credential": st.secrets["TURN_PASSWORD"]
             }
         ]
     },
 )
+
 
 # ============================================================
 # CANVAS CONTROLS AND DOWNLOAD
